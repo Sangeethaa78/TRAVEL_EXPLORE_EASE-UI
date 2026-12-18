@@ -1,5 +1,7 @@
 Travel Explore – UI/UX Design
 
+View Complete UI/UX Design : https://www.figma.com/design/PqRIjmTZgeoiP8UrIwRKpS/TRAVEL-EXPLORATION-APP?node-id=0-1&t=3hqHilrW5DfEktb1-1
+
 About the Project
 
 Travel Explore is a UI/UX design project created to provide users with a simple and convenient way to explore travel destinations.
@@ -26,10 +28,6 @@ Key Screens
 - Explore Destinations
 - Destination Details
 - Booking Screen
-
-Design
-
-[View Complete UI/UX Design](Travel_Explore_UIUX_Design.pdf)
 
 Designed By
 
